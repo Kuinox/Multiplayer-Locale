@@ -148,6 +148,40 @@
   <MpAnotherRitualInProgress>Another ritual setup session is already in progress.</MpAnotherRitualInProgress>
   <MpSwitchToMap>Switch to map</MpSwitchToMap>
   <MpMapPortalSession>Entering {0} session</MpMapPortalSession>
+
+  <!-- Player-to-player trading -->
+  <MpPlayerTradeWith>Trade with {0}</MpPlayerTradeWith>
+  <MpPlayerTradeWithDesc>Propose a trade to {0}. Both sides offer items from their storage, home area or pawns' inventories on this map, and the swap happens once both accept.</MpPlayerTradeWithDesc>
+  <MpPlayerTradeOpen>Open trade</MpPlayerTradeOpen>
+  <MpPlayerTradeOpenDesc>Open the ongoing trade with {0}.</MpPlayerTradeOpenDesc>
+  <MpPlayerTradeNoNegotiator>no colonist able to negotiate</MpPlayerTradeNoNegotiator>
+  <MpPlayerTradeTargetDowned>{0} is downed.</MpPlayerTradeTargetDowned>
+  <MpPlayerTradeSession>Trade with {0}</MpPlayerTradeSession>
+  <MpPlayerTradeTitle>Trade: {0} ⇄ {1}</MpPlayerTradeTitle>
+  <MpPlayerTradeYourOffer>You give</MpPlayerTradeYourOffer>
+  <MpPlayerTradeTheirOffer>You receive</MpPlayerTradeTheirOffer>
+  <MpPlayerTradeOfferOf>{0} gives</MpPlayerTradeOfferOf>
+  <MpPlayerTradeValue>value {0}</MpPlayerTradeValue>
+  <MpPlayerTradeAvailable>Available</MpPlayerTradeAvailable>
+  <MpPlayerTradeAccepted>Accepted</MpPlayerTradeAccepted>
+  <MpPlayerTradeNotAccepted>Not accepted yet</MpPlayerTradeNotAccepted>
+  <MpPlayerTradeHint>Any change to either offer withdraws both acceptances. Items go to the receiving negotiator, to a caravan's inventory, or to the trade drop spot when trading with a caravan.</MpPlayerTradeHint>
+  <MpPlayerTradeAccept>Accept</MpPlayerTradeAccept>
+  <MpPlayerTradeUnaccept>Withdraw acceptance</MpPlayerTradeUnaccept>
+  <MpPlayerTradeReset>Reset my offer</MpPlayerTradeReset>
+  <MpPlayerTradeCancel>Cancel trade</MpPlayerTradeCancel>
+  <MpPlayerTradeRequested>{0} wants to trade with you.</MpPlayerTradeRequested>
+  <MpPlayerTradeOfferChanged>The offer changed before your acceptance arrived. Review it and accept again.</MpPlayerTradeOfferChanged>
+  <MpPlayerTradeEmpty>Nothing is offered on either side.</MpPlayerTradeEmpty>
+  <MpPlayerTradeMissingItems>{0} no longer has enough {1}. Both acceptances were withdrawn.</MpPlayerTradeMissingItems>
+  <MpPlayerTradeCompleted>Trade between {0} and {1} completed.</MpPlayerTradeCompleted>
+  <MpPlayerTradeCancelledBy>{0} cancelled the trade.</MpPlayerTradeCancelledBy>
+  <MpPlayerTradeCancelledNegotiator>Trade cancelled: {0} ({1}) is no longer available.</MpPlayerTradeCancelledNegotiator>
+  <MpPlayerTradeNoMap>their settlement map isn't loaded</MpPlayerTradeNoMap>
+  <MpPlayerTradeCaravanReport>Going to trade with {0}</MpPlayerTradeCaravanReport>
+  <MpPlayerTradeRequestedCaravan>A caravan from {0} arrived and wants to trade with you.</MpPlayerTradeRequestedCaravan>
+  <MpPlayerTradeCancelledCaravanLeft>Trade cancelled: the caravan from {0} left.</MpPlayerTradeCancelledCaravanLeft>
+  <MpPlayerTradeCancelledFaction>Trade cancelled: a side is no longer a player faction.</MpPlayerTradeCancelledFaction>
   <MpGrowthMomentSession>{0}'s growth moment session</MpGrowthMomentSession>
 
   <!-- Connecting -->
