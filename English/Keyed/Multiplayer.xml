@@ -392,5 +392,11 @@
   <MpMechNoQualityBuild>No quality builds</MpMechNoQualityBuild>
   <MpMechNoQualityBuildDesc>When on, this mech won't finish building anything that has a quality (furniture, beds, art...), so a colonist builds it instead. It still delivers materials.</MpMechNoQualityBuildDesc>
   <MpMechNoQualityBuildReason>Not allowed to build things with a quality</MpMechNoQualityBuildReason>
+  <MpMakeIdeoFluid>Make fluid</MpMakeIdeoFluid>
+  <MpMakeIdeoFluidDesc>Turn this ideoligion fluid, as if it had been made fluid at the start of the game: rituals and conversions earn development points, and you can reform it. Every pawn of your faction joins it. Other factions that share it keep a fixed copy.</MpMakeIdeoFluidDesc>
+  <MpMakeIdeoFluidConfirm>Make {0} fluid?\n\nIt keeps its memes, precepts, roles and rituals, and starts earning development points so you can reform it. Every pawn of your faction that follows another ideoligion converts to it. Other factions that share it keep a fixed copy.\n\nThis can't be undone.</MpMakeIdeoFluidConfirm>
+  <MpMakeIdeoFluidDone>{0} is now fluid.</MpMakeIdeoFluidDone>
+  <MpFluidIdeoCheckbox>Fluid ideoligion</MpFluidIdeoCheckbox>
+  <MpFluidIdeoCheckboxDesc>Start with the chosen preset as a fluid ideoligion: it earns development points from rituals and conversions, and can be reformed.</MpFluidIdeoCheckboxDesc>
 
 </LanguageData>
