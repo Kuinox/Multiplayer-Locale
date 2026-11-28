@@ -389,4 +389,8 @@
   <MpHideTranslationMods>Hide translation mods</MpHideTranslationMods>
   <MpHideTranslationModsDesc>Translation mods are always compatible.</MpHideTranslationModsDesc>
 
+  <MpMechNoQualityBuild>No quality builds</MpMechNoQualityBuild>
+  <MpMechNoQualityBuildDesc>When on, this mech won't finish building anything that has a quality (furniture, beds, art...), so a colonist builds it instead. It still delivers materials.</MpMechNoQualityBuildDesc>
+  <MpMechNoQualityBuildReason>Not allowed to build things with a quality</MpMechNoQualityBuildReason>
+
 </LanguageData>
